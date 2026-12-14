@@ -5,8 +5,10 @@ public class Task_1 {
         int a = 7;
         int b = 9;
 
-        a=a*b/a;
-        b=((a*a)%5)+a%6+a%6;
+        a= a + b;
+        b= a - b;
+        a = a - b;
+
 
         System.out.println(a);
         System.out.println(b);
